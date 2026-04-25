@@ -1,0 +1,30 @@
+{
+  "node_types": [
+    "customer",
+    "transaction",
+    "merchant",
+    "device",
+    "location"
+  ],
+  "edge_types": [
+    "('customer', 'owns', 'transaction')",
+    "('transaction', 'pays_to', 'merchant')",
+    "('customer', 'uses', 'device')",
+    "('device', 'located_at', 'location')",
+    "('customer', 'lives_in', 'location')"
+  ],
+  "num_nodes": {
+    "customer": 983,
+    "transaction": 1296675,
+    "merchant": 693,
+    "device": 2929,
+    "location": 452
+  },
+  "num_edges": {
+    "('customer', 'owns', 'transaction')": 1296675,
+    "('transaction', 'pays_to', 'merchant')": 1296675,
+    "('customer', 'uses', 'device')": 2929,
+    "('device', 'located_at', 'location')": 2929,
+    "('customer', 'lives_in', 'location')": 983
+  }
+}

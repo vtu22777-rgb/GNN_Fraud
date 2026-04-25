@@ -1,0 +1,53 @@
+[
+  {
+    "case_id": 1,
+    "global_idx": 1102584,
+    "probability": 0.9851439595222473,
+    "explanation": "\ud83d\udea8 **Fraud Alert**: very high amount ($755.38), late-night transaction (22:00)\n   **Confidence**: 98.5%",
+    "risk_factors": [
+      "very high amount ($755.38)",
+      "late-night transaction (22:00)"
+    ]
+  },
+  {
+    "case_id": 2,
+    "global_idx": 1102587,
+    "probability": 0.9964091181755066,
+    "explanation": "\ud83d\udea8 **Fraud Alert**: very high amount ($1041.04), late-night transaction (22:00)\n   **Confidence**: 99.6%",
+    "risk_factors": [
+      "very high amount ($1041.04)",
+      "late-night transaction (22:00)"
+    ]
+  },
+  {
+    "case_id": 3,
+    "global_idx": 1102626,
+    "probability": 0.9894894957542419,
+    "explanation": "\ud83d\udea8 **Fraud Alert**: very high amount ($894.30), late-night transaction (22:00), elevated merchant risk (fraud rate: 2.2%)\n   **Confidence**: 98.9%",
+    "risk_factors": [
+      "very high amount ($894.30)",
+      "late-night transaction (22:00)",
+      "elevated merchant risk (fraud rate: 2.2%)"
+    ]
+  },
+  {
+    "case_id": 4,
+    "global_idx": 1102663,
+    "probability": 0.9906007051467896,
+    "explanation": "\ud83d\udea8 **Fraud Alert**: very high amount ($1043.87), late-night transaction (22:00)\n   **Confidence**: 99.1%",
+    "risk_factors": [
+      "very high amount ($1043.87)",
+      "late-night transaction (22:00)"
+    ]
+  },
+  {
+    "case_id": 5,
+    "global_idx": 1102723,
+    "probability": 0.9195488095283508,
+    "explanation": "\ud83d\udea8 **Fraud Alert**: high amount ($322.96), late-night transaction (23:00)\n   **Confidence**: 92.0%",
+    "risk_factors": [
+      "high amount ($322.96)",
+      "late-night transaction (23:00)"
+    ]
+  }
+]

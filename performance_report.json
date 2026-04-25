@@ -1,0 +1,57 @@
+{
+  "model_info": {
+    "model_type": "Heterogeneous Graph Neural Network",
+    "architecture": "HeteroConv with SAGEConv layers",
+    "hidden_channels": 64,
+    "output_channels": 32,
+    "threshold": 0.9,
+    "total_parameters": 66050
+  },
+  "dataset_info": {
+    "total_transactions": 1296675,
+    "total_frauds": 7506,
+    "fraud_rate": 0.005788651743883394,
+    "train_size": 907672,
+    "val_size": 194501,
+    "test_size": 194502
+  },
+  "performance": {
+    "test_auc": 0.9328405435798479,
+    "test_f1": 0.38201509681654083,
+    "test_precision": 0.30407523510971785,
+    "test_recall": 0.5136804942630185,
+    "frauds_detected": 1914,
+    "frauds_caught": 582,
+    "catch_rate": 0.5136804942630185
+  },
+  "graph_structure": {
+    "node_types": [
+      "customer",
+      "transaction",
+      "merchant",
+      "device",
+      "location"
+    ],
+    "edge_types": [
+      "('customer', 'owns', 'transaction')",
+      "('transaction', 'pays_to', 'merchant')",
+      "('customer', 'uses', 'device')",
+      "('device', 'located_at', 'location')",
+      "('customer', 'lives_in', 'location')"
+    ],
+    "num_nodes": {
+      "customer": 983,
+      "transaction": 1296675,
+      "merchant": 693,
+      "device": 2929,
+      "location": 452
+    },
+    "num_edges": {
+      "('customer', 'owns', 'transaction')": 1296675,
+      "('transaction', 'pays_to', 'merchant')": 1296675,
+      "('customer', 'uses', 'device')": 2929,
+      "('device', 'located_at', 'location')": 2929,
+      "('customer', 'lives_in', 'location')": 983
+    }
+  }
+}
